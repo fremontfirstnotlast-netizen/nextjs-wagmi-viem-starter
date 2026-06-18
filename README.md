@@ -1,4 +1,4 @@
-# nextjs-wagmi-viem-starter
+*# nextjs-wagmi-viem-starter
 
 NextJS 13 with wagmi & viem
 
